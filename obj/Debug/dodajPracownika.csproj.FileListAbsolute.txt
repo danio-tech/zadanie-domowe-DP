@@ -1,0 +1,10 @@
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\bin\Debug\dodajPracownika.exe.config
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\bin\Debug\dodajPracownika.exe
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\bin\Debug\dodajPracownika.pdb
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.csproj.AssemblyReference.cache
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.Form1.resources
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.Properties.Resources.resources
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.csproj.GenerateResource.cache
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.csproj.CoreCompileInputs.cache
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.exe
+C:\Users\student\Documents\3tp\DP\desktopowe\dodajPracownika\obj\Debug\dodajPracownika.pdb
